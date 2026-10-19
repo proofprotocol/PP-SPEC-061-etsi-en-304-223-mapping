@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-061: Proof of Efficacy Mapping to ETSI EN 304 223 Baseline Cyber Security Requirements for AI Models and Systems, version 0.1.0
 Schedule version: 1, published 2026-10-12
