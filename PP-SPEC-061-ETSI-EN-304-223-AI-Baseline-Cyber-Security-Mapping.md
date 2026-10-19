@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
 | Date | October 8, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | ETSI EN 304 223 V2.1.1 (2025-12), Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -116,7 +116,7 @@ The deliverable carries an ETSI copyright notification stating that no part may 
 
 The UK AI Cyber Security Code of Practice, from which ETSI TS 104 223 originated, is a separate UK Government publication made available under the Open Government Licence v3.0 except where otherwise stated. This mapping maps to the ETSI deliverable, not to the UK Code; implementers mapping to the UK Code SHOULD record it as a separate source.
 
-This Proof Protocol mapping is independently authored and Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 Contributors MUST NOT copy ETSI normative text, principle wording, provision wording, or definitions into this repository. Reference clause, principle, and provision identifiers and independently authored descriptions only.
 
@@ -143,4 +143,4 @@ This mapping is versioned independently of ETSI EN 304 223. Material upstream ch
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
