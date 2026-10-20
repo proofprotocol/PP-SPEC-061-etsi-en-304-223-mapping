@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-061: Proof of Efficacy Mapping to ETSI EN 304 223 Baseline Cyber Security Requirements for AI Models and Systems
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
